@@ -1,0 +1,41 @@
+{
+  "kind": "singleType",
+  "collectionName": "netflixes",
+  "info": {
+    "singularName": "netflix",
+    "pluralName": "netflixes",
+    "displayName": "NETFLIX"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Logo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "ImgPerfil": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Cantidadnotificaciones": {
+      "type": "integer"
+    },
+    "Fila": {
+      "type": "boolean"
+    }
+  }
+}

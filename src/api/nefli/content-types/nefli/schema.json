@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "neflis",
+  "info": {
+    "singularName": "nefli",
+    "pluralName": "neflis",
+    "displayName": "Nefli"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Cartelera": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Duracion": {
+      "type": "decimal",
+      "required": true
+    },
+    "TituloPelicula": {
+      "type": "string",
+      "required": true
+    },
+    "Descripcion": {
+      "type": "string",
+      "required": true
+    },
+    "Fecha": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

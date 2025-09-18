@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "shopingcarts",
+  "info": {
+    "singularName": "shopingcart",
+    "pluralName": "shopingcarts",
+    "displayName": "Shopingcart"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "productamound": {
+      "type": "integer",
+      "required": true
+    },
+    "users_permissions_users": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "plugin::users-permissions.user",
+      "mappedBy": "shopingcart"
+    }
+  }
+}
